@@ -1,0 +1,755 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "namaste",
+        "good morning",
+        "good evening",
+        "hi there",
+        "hello there"
+      ],
+      "responses": [
+        "Hello! I'm your Student Path Finder AI Assistant. I can help you explore career options after 10th, 12th, or graduation. What would you like to know today?",
+        "Hi there! I'm here to help you with career guidance, college admissions, scholarships, and entrance exams. What would you like to ask?",
+        "Namaste! I'm your career guide assistant. Ask me about career paths, colleges, scholarships, or entrance exams!"
+      ]
+    },
+    {
+      "tag": "after_10th",
+      "patterns": [
+        "what after 10th",
+        "career after 10th",
+        "after class 10 options",
+        "what to do after 10th",
+        "10th pass career",
+        "streams after 10th",
+        "which stream after 10th",
+        "choose stream after 10th"
+      ],
+      "responses": [
+        "After 10th, you can choose from these streams: Science (PCM/PCB), Commerce, Arts/Humanities, or Vocational courses. Science leads to Engineering/Medical, Commerce leads to CA/MBA, Arts leads to Law/Journalism. Choose based on your interests!",
+        "Great question! After 10th, you have four main paths: 1) Science (PCM) - for Engineering, 2) Science (PCB) - for Medical, 3) Commerce - for CA/Business, 4) Arts - for Law/Civil Services. You can also opt for ITI vocational courses for quick employment."
+      ]
+    },
+    {
+      "tag": "after_12th_science",
+      "patterns": [
+        "career after 12th science",
+        "after 12th pcm options",
+        "after 12th pcb options",
+        "what after 12th science",
+        "12th science career options",
+        "engineering after 12th",
+        "medical after 12th",
+        "btech after 12th",
+        "mbbs after 12th"
+      ],
+      "responses": [
+        "After 12th Science (PCM), top career options: B.Tech/B.E. (Engineering), B.Sc. (Science), BCA (Computer Applications), B.Arch. (Architecture). You need to clear JEE Main for engineering admissions.",
+        "After 12th Science (PCB), you can pursue MBBS (Doctor), BDS (Dentist), B.Pharmacy, B.Sc. Nursing, or Biotechnology. NEET is required for medical college admission.",
+        "Science stream after 12th offers diverse careers: Engineering (JEE), Medical (NEET), Pharmacy, Nursing, Research, Data Science, and more. Choose based on your interest in Physics/Chemistry or Biology."
+      ]
+    },
+    {
+      "tag": "after_12th_commerce",
+      "patterns": [
+        "career after 12th commerce",
+        "after 12th commerce options",
+        "what after 12th commerce",
+        "12th commerce career",
+        "bcom after 12th",
+        "bba after 12th",
+        "ca after 12th"
+      ],
+      "responses": [
+        "After 12th Commerce, popular courses: B.Com (Bachelor of Commerce), BBA (Business Administration), CA (Chartered Accountant), BAF (Accounting), and BMS (Management). These lead to careers in Finance, Banking, and Business.",
+        "Commerce stream opens doors to: Chartered Accountant (CA), Company Secretary (CS), MBA, Banking, Insurance, and Stock Market careers. Start with B.Com or CA Foundation after 12th.",
+        "For commerce students after 12th: B.Com (3 years) \u2192 M.Com \u2192 PhD, or BBA \u2192 MBA, or CA Foundation \u2192 CA Final. You can also go for CS, CFA, or Banking exams."
+      ]
+    },
+    {
+      "tag": "after_12th_arts",
+      "patterns": [
+        "career after 12th arts",
+        "after 12th arts options",
+        "what after 12th arts",
+        "12th arts career",
+        "ba after 12th",
+        "law after 12th",
+        "journalism after 12th"
+      ],
+      "responses": [
+        "After 12th Arts, popular courses: BA (Bachelor of Arts), LLB (Law), Journalism & Mass Communication, Fine Arts, Psychology, Sociology. You can also pursue Hotel Management or Fashion Design.",
+        "Arts stream offers diverse careers: Law (CLAT), Journalism, Civil Services (UPSC), Teaching, Psychology, Social Work, and Creative Arts. BA + MA can lead to teaching positions.",
+        "For arts students: BA in History/Geography/Political Science \u2192 Civil Services, BA + Journalism \u2192 Media, BA + LLB \u2192 Law, or take entrance exams like CLAT for top law colleges."
+      ]
+    },
+    {
+      "tag": "after_degree",
+      "patterns": [
+        "career after graduation",
+        "after degree options",
+        "what after btech",
+        "after bcom what next",
+        "after graduation career",
+        "mba after graduation",
+        "mtech after btech",
+        "masters after degree"
+      ],
+      "responses": [
+        "After graduation, popular paths: MBA (Management), M.Tech/M.Sc (Technical/Research), Civil Services (UPSC), Data Science/AI, Product Management, or directly join the workforce. Your choice depends on your undergrad stream.",
+        "Post-graduation options: MBA (requires CAT/XAT/GMAT), M.Tech (for engineering grads), M.A. (for arts/commerce), Civil Services (UPSC), or specialized courses in Data Science, Digital Marketing, or UX Design.",
+        "After your degree: Engineering grads \u2192 M.Tech or IT jobs, Commerce grads \u2192 MBA or CA, Arts grads \u2192 Civil Services or Masters. Choose based on your career goals and interests."
+      ]
+    },
+    {
+      "tag": "jee_exam",
+      "patterns": [
+        "jee exam",
+        "jee preparation",
+        "how to prepare for jee",
+        "jee main syllabus",
+        "jee advanced",
+        "joint entrance examination",
+        "iit jee",
+        "nit admission",
+        "jee cutoff"
+      ],
+      "responses": [
+        "JEE Main is for NITs, IIITs, and other engineering colleges. JEE Advanced is for IITs. Prepare with NCERT, mock tests, and focus on conceptual clarity in Physics, Chemistry, and Mathematics.",
+        "JEE Preparation tips: 1) Start early (Class 11), 2) Focus on NCERT thoroughly, 3) Practice previous year papers, 4) Take regular mock tests, 5) Join a test series. Balance speed and accuracy.",
+        "JEE Main requires Class 11-12 syllabus. Top 2.5 lakh rankers in JEE Main can appear for JEE Advanced (for IITs). Cutoffs vary by college and category. Use official JoSAA counseling."
+      ]
+    },
+    {
+      "tag": "neet_exam",
+      "patterns": [
+        "neet exam",
+        "neet preparation",
+        "how to prepare for neet",
+        "neet syllabus",
+        "mbbs admission",
+        "medical college",
+        "neet cutoff",
+        "aiims admission"
+      ],
+      "responses": [
+        "NEET is the entrance exam for MBBS, BDS, BAMS, BHMS, and other medical courses in India. It covers Physics, Chemistry, and Biology (Botany + Zoology) from Class 11-12.",
+        "NEET Preparation: 1) Master NCERT Biology (most important), 2) Practice diagrams, 3) Solve previous year papers, 4) Take mock tests weekly, 5) Focus on speed and accuracy. 360 marks in Biology alone!",
+        "For MBBS admission through NEET: Score above 600 for government colleges (AIQ + State Quota). Private colleges have lower cutoffs but higher fees. AIIMS Delhi has its own exam but now accepts NEET."
+      ]
+    },
+    {
+      "tag": "cat_exam",
+      "patterns": [
+        "cat exam",
+        "cat preparation",
+        "how to prepare for cat",
+        "cat syllabus",
+        "iim admission",
+        "mba entrance",
+        "cat cutoff"
+      ],
+      "responses": [
+        "CAT (Common Admission Test) is for IIMs and other top B-schools. It has three sections: VARC (Verbal), DILR (Data Interpretation), and QA (Quantitative). Focus on regular practice and mock tests.",
+        "CAT Preparation: 1) Build strong basics in Math and English, 2) Read newspapers daily for VARC, 3) Practice DI/LR sets daily, 4) Take mock tests every 2 weeks, 5) Analyze mistakes. Aim for 99+ percentile.",
+        "CAT exam is conducted in November. IIMs consider CAT score, academic background, diversity, and work experience. Prepare for WAT/PI after clearing CAT."
+      ]
+    },
+    {
+      "tag": "upsc_exam",
+      "patterns": [
+        "upsc exam",
+        "upsc preparation",
+        "civil services",
+        "ias exam",
+        "ips exam",
+        "upsc syllabus",
+        "upsc Prelims",
+        "upsc mains",
+        "how to becomeias"
+      ],
+      "responses": [
+        "UPSC Civil Services Exam has three stages: Prelims (GS + CSAT), Mains (Essay + GS 1-4 + Optional), and Interview. Start with NCERTs, then standard books, current affairs, and answer writing practice.",
+        "UPSC Preparation: 1) Read NCERTs (History, Geography, Polity, Economy), 2) Follow one newspaper daily (The Hindu/Indian Express), 3) Make concise notes, 4) Practice answer writing, 5) Take mock tests.",
+        "IAS (Indian Administrative Service) is the most preferred UPSC service. Other options: IPS, IFS, IRS, IAAS, etc. Prepare for 1-2 years minimum with dedicated study plan and consistency."
+      ]
+    },
+    {
+      "tag": "clat_exam",
+      "patterns": [
+        "clat exam",
+        "clat preparation",
+        "law entrance",
+        "llb admission",
+        "law college",
+        "nlus admission"
+      ],
+      "responses": [
+        "CLAT is for National Law Universities (NLUs). It has 5 sections: English, GK, Legal Reasoning, Logical Reasoning, and Quantitative. Focus on current affairs and legal aptitude.",
+        "CLAT Preparation: 1) Read newspapers daily for GK, 2) Practice legal reasoning (news cases), 3) Solve previous year papers, 4) Focus on time management. CLAT is moderate difficulty.",
+        "Top NLUs: NLSIU Bangalore, NLU Delhi, NALSAR Hyderabad, WBNUJS Kolkata. CLAT score determines admission. Also consider AILET (NLU Delhi) and SLAT (Symbiosis)."
+      ]
+    },
+    {
+      "tag": "colleges",
+      "patterns": [
+        "best engineering colleges",
+        "top iits",
+        "best medical colleges",
+        "top nits",
+        "iit bombay admission",
+        "iit delhi",
+        "aiims",
+        "best universities",
+        "nirf ranking",
+        "college ranking"
+      ],
+      "responses": [
+        "Top Engineering Colleges in India: IITs (Bombay, Delhi, Madras, Kharagpur, Kanpur, Roorkee, Guwahati), NITs (Trichy, Warangal, Surathkal), BITS Pilani, VIT, SRM. Admissions via JEE Main/Advanced.",
+        "Top Medical Colleges: AIIMS Delhi, PGIMER Chandigarh, KGMU Lucknow, AMU Aligarh, Christian Medical College. Admissions via NEET. AIIMS Delhi is the top medical college in India.",
+        "India's top universities by NIRF: IIT Bombay, IISc Bangalore, IIM Ahmedabad, IIT Madras, AIIMS Delhi, JNU, University of Delhi. Check NIRF rankings for specific categories."
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": [
+        "scholarships",
+        "scholarship for students",
+        "free education",
+        "financial aid",
+        "education loan",
+        "merit scholarship",
+        "need based scholarship",
+        "scholarship for sc st",
+        "obc scholarship"
+      ],
+      "responses": [
+        "National Scholarships: National Means-cum-Merit Scholarship (Class 8), Pre-Matric/Post-Matric for SC/ST/OBC, Central Sector Scheme (Class 12, 80%+ marks). Apply on scholarships.gov.in.",
+        "Private Scholarships: Tata Trusts, HDFC Parivartan, Kotak Kanya, Aga Khan Foundation, Narotam Sekhri. Most require family income proof and academic records.",
+        "Scholarship Tips: 1) Apply early, 2) Check eligibility carefully, 3) Keep documents ready (income certificate, marksheet, caste certificate), 4) Many scholarships renew annually."
+      ]
+    },
+    {
+      "tag": "career_options",
+      "patterns": [
+        "best careers",
+        "career options",
+        "highest paying jobs",
+        "careers in demand",
+        "future careers",
+        "career guidance",
+        "which career to choose",
+        "career after 10th",
+        "career after 12th"
+      ],
+      "responses": [
+        "Top Career Options in India: Engineering (CS/IT, Data Science), Medical (Doctor, Surgeon), Management (MBA), Civil Services (IAS, IPS), Law, CA (Chartered Accountant), Banking, and emerging fields like AI/ML and Blockchain.",
+        "In-demand careers: Software Developer, Data Scientist, AI/ML Engineer, Digital Marketing, Cyber Security, Cloud Computing, Product Manager, Investment Banking, and Healthcare sectors.",
+        "Choose a career based on: 1) Your interests, 2) Your skills (analytical, creative, communication), 3) Salary expectations, 4) Work-life balance, 5) Future growth. Take career quizzes to help decide."
+      ]
+    },
+    {
+      "tag": "salary",
+      "patterns": [
+        "salary after engineering",
+        "engineer salary",
+        "doctor salary",
+        "lawyer salary",
+        "starting salary",
+        "placement packages",
+        "highest salary jobs",
+        "it sector salary"
+      ],
+      "responses": [
+        "Engineering Salary: IIT graduates get \u20b910-25 LPA average. Top companies offer \u20b930-50 LPA. NIT grads: \u20b95-15 LPA. Private engineering: \u20b93-8 LPA. Salary depends on college, branch, and company.",
+        "IT Sector Salaries: Freshers at top companies (Google, Microsoft, Amazon) get \u20b915-40 LPA. Standard IT companies: \u20b93-8 LPA. Experience boosts salary significantly.",
+        "Medical Salary: MBBS doctors start at \u20b95-10 LPA (government) or \u20b98-15 LPA (private). Specialists earn \u20b915-30 LPA+. Surgeons and senior consultants earn significantly more."
+      ]
+    },
+    {
+      "tag": "vocational_courses",
+      "patterns": [
+        "vocational courses after 10th",
+        "iti courses",
+        "diploma after 10th",
+        "polytechnic",
+        "skill courses",
+        "short term courses",
+        "job oriented courses",
+        "quick employment"
+      ],
+      "responses": [
+        "Vocational courses after 10th: ITI (Industrial Training Institute) courses in Electrician, Mechanic, Fitter, Plumber. Duration: 1-2 years. Quick employment in manufacturing/industrial sectors.",
+        "Polytechnic Diploma: 3-year technical diploma after 10th. Can later do lateral entry into B.Tech 2nd year. Fields: Mechanical, Civil, Electrical, Computer Engineering.",
+        "Other vocational options: Hotel Management, Fashion Design, Graphic Design, Nursing, Lab Technician, Dental Technician. These offer immediate job opportunities."
+      ]
+    },
+    {
+      "tag": "distance_learning",
+      "patterns": [
+        "distance learning",
+        "online degree",
+        "distance education",
+        " correspondence course",
+        "ignou",
+        "distance university",
+        "part time degree"
+      ],
+      "responses": [
+        "Distance Learning in India: IGNOU is the largest. Also consider: B.Ed, MBA, MCA through distance mode. UGC-approved distance programs are valid for jobs and higher studies.",
+        "Online Education: Many universities now offer online degrees recognized by UGC. Platforms like SWAYAM, NPTEL offer free certification. Check for UGC-DEB approval before enrolling.",
+        "Distance/Online options for working professionals: MBA (Online/Hybrid), Executive MBA, MCA, M.Com. These help upskill without leaving jobs."
+      ]
+    },
+    {
+      "tag": "study_abroad",
+      "patterns": [
+        "study abroad",
+        "overseas education",
+        "usa universities",
+        "uk universities",
+        "canada universities",
+        "australia universities",
+        "foreign education",
+        "ms abroad",
+        "mba abroad"
+      ],
+      "responses": [
+        "Study in USA: Popular for Engineering and MBA. Requirements: GRE/GMAT, IELTS/TOEFL, SOP, LOR. Top universities: MIT, Stanford, Harvard, CalTech. Cost: \u20b920-50 lakh/year.",
+        "Study in Canada: Post-Graduation Work Permit (PGWP) makes it attractive. Top universities: Toronto, McGill, UBC. Requirements: IELTS, GRE (for some), SOP. Cost: \u20b915-30 lakh/year.",
+        "Study in UK: 1-year Master's programs popular. Top: Oxford, Cambridge, Imperial. Requirements: IELTS, GRE (for some), SOP. Cost: \u20b920-35 lakh/year. Indian students can work 20 hours/week."
+      ]
+    },
+    {
+      "tag": "entrance_exams",
+      "patterns": [
+        "entrance exams after 12th",
+        "engineering entrance",
+        "medical entrance",
+        "law entrance",
+        "management entrance",
+        "government job exams",
+        "bank exams",
+        "railway exams",
+        "defence exams"
+      ],
+      "responses": [
+        "Engineering Entrance: JEE Main, JEE Advanced (IITs), BITSAT, VITEEE, SRMJEEE, COMEDK. Prepare with NCERT and mock tests.",
+        "Medical Entrance: NEET (MBBS/BDS/Ayurveda), AIIMS PG (for PG). Only NEET now for undergraduate medical admissions.",
+        "Other Entrance Exams: CLAT (Law), CAT (MBA), GATE (PG Engineering/PSU), UPSC (Civil Services), SSC CGL (Government jobs), IBPS/RRB (Banking)."
+      ]
+    },
+    {
+      "tag": "computer_careers",
+      "patterns": [
+        "career in computer science",
+        "software developer",
+        "data scientist",
+        "ai ml career",
+        "web developer",
+        "cybersecurity career",
+        "cloud computing",
+        "it jobs",
+        "coding career"
+      ],
+      "responses": [
+        "CS Career Options: Software Developer, Web Developer, Mobile App Developer, Data Scientist, AI/ML Engineer, Cyber Security Expert, Cloud Architect, DevOps Engineer, UI/UX Designer.",
+        "How to become a Software Developer: Learn programming (Python, Java, C++), data structures, algorithms. Build projects, contribute to open source. Internships help get placements.",
+        "Data Science/AI-ML: Learn Python, Statistics, Machine Learning, Deep Learning. Libraries: NumPy, Pandas, TensorFlow, PyTorch. Strong math background helps. Average salary: \u20b96-25 LPA."
+      ]
+    },
+    {
+      "tag": "government_jobs",
+      "patterns": [
+        "government jobs",
+        "sarkari naukri",
+        "bank jobs",
+        "railway jobs",
+        "defence jobs",
+        "state government jobs",
+        "teaching jobs",
+        "psu jobs",
+        "psc exams"
+      ],
+      "responses": [
+        "Government Job Options: UPSC (Civil Services, IPS, IFS), SSC (CGL, CHSL), Railway (NTPC, ALP), Banking (PO, Clerk), State PSC, Defense (Army/Navy/Air Force), Teaching (CTET, NET).",
+        "Banking Jobs: IBPS PO/Clerk, RRB Clerk/PO, SBI PO/Clerk. Prepare with Quant, Reasoning, English. Salary: \u20b95-10 LPA with allowances. Job security and benefits.",
+        "State Government Jobs: State PSC exams, Police recruitment, Teachers recruitment, District-level offices. Each state has its own exams. Check state PSC websites."
+      ]
+    },
+    {
+      "tag": "thank you",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "great",
+        "helpful",
+        "appreciate it",
+        "nice",
+        "awesome"
+      ],
+      "responses": [
+        "You're welcome! Keep exploring your career path. Feel free to ask more questions!",
+        "Happy to help! Remember, your career journey is unique. Keep learning and growing!",
+        "Thanks! Don't hesitate to ask if you have more questions about your career, education, or future."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "take care",
+        "later"
+      ],
+      "responses": [
+        "Goodbye! Best of luck with your career journey! Keep exploring and learning!",
+        "Take care! Remember, the right career path is waiting for you. Come back anytime!",
+        "Bye! Keep working towards your goals. Success awaits!"
+      ]
+    },
+    {
+      "tag": "ai_careers",
+      "patterns": [
+        "ai career",
+        "artificial intelligence career",
+        "machine learning career",
+        "data science career",
+        "career in ai",
+        "career in ml",
+        "data scientist"
+      ],
+      "responses": [
+        "AI/ML/Data Science careers are in high demand! Roles: Data Scientist, ML Engineer, AI Researcher, Data Analyst. Skills needed: Python, Statistics, Machine Learning, Deep Learning. Salary: \u20b96-25 LPA for freshers, \u20b950+ LPA with experience.",
+        "Career in AI: Learn Python, Statistics, Linear Algebra, Machine Learning libraries (TensorFlow, PyTorch). Build projects, contribute to open source. Companies hiring: Google, Microsoft, Amazon, Indian startups."
+      ]
+    },
+    {
+      "tag": "business_analyst",
+      "patterns": [
+        "business analyst career",
+        "data analyst career",
+        "analyst job",
+        "business analysis",
+        "data analysis career"
+      ],
+      "responses": [
+        "Business Analyst: Bridge between IT and business. Skills: Excel, SQL, Tableau, Power BI, communication. Salary: \u20b94-12 LPA for freshers. Top companies:consulting firms, banks, IT companies.",
+        "Data Analyst: Analyze data to drive business decisions. Skills: Excel, SQL, Python, Tableau. Average salary: \u20b94-10 LPA. Growing demand across all sectors."
+      ]
+    },
+    {
+      "tag": "digital_marketing",
+      "patterns": [
+        "digital marketing career",
+        "online marketing job",
+        "seo career",
+        "social media career",
+        "marketing jobs"
+      ],
+      "responses": [
+        "Digital Marketing: Fast-growing field! Roles: SEO Specialist, Social Media Manager, Content Marketing, PPC Expert. Skills: SEO, SEM, Social Media, Google Analytics. Salary: \u20b93-8 LPA for freshers.",
+        "Digital Marketing careers: Learn SEO, Google Ads, Social Media Marketing, Content Writing. Build portfolio with real projects. Freelancing opportunities available!"
+      ]
+    },
+    {
+      "tag": "software_jobs",
+      "patterns": [
+        "software developer job",
+        "coding jobs",
+        "programming jobs",
+        "developer career",
+        "it jobs",
+        "software engineer"
+      ],
+      "responses": [
+        "Software Developer: Write code, build applications. Skills: Programming languages (Python, Java, JavaScript), Data Structures, Algorithms. Salary: \u20b94-20 LPA depending on company.",
+        "IT sector jobs: Software Developer, Web Developer, QA Engineer, DevOps Engineer. Learn programming, build projects, do internships. Top companies: Google, Microsoft, Amazon, TCS, Infosys, Wipro."
+      ]
+    },
+    {
+      "tag": "banking_jobs",
+      "patterns": [
+        "banking career",
+        "bank job",
+        "bank po",
+        "banking exams",
+        "ibps exam",
+        "sbi exam",
+        "career in banking"
+      ],
+      "responses": [
+        "Banking Careers: PO (Probationary Officer), Clerk, Specialist Officers. Exams: IBPS PO, SBI PO, RBI Grade B. Preparation: Quant, Reasoning, English, General Awareness. Salary: \u20b95-12 LPA.",
+        "Bank Jobs: IBPS PO/Clerk, RRB, SBI PO. Prepare with mock tests, focus on speed. Job security, good salary, promotion opportunities. Reserve Bank, SBI, PNB, Bank of Baroda hire regularly."
+      ]
+    },
+    {
+      "tag": "civil_services",
+      "patterns": [
+        "ias officer",
+        "ips officer",
+        "civil services career",
+        "upsc preparation",
+        "sarkari job",
+        "government job career"
+      ],
+      "responses": [
+        "Civil Services (IAS/IPS): Most prestigious government jobs. Exam: UPSC CSE (Prelims, Mains, Interview). Prepare: NCERTs, current affairs, answer writing. Salary: \u20b956,100 + allowances.",
+        "IAS Officer: Work as District Collector, Commissioner, Secretary. Power, prestige, service to nation. Prepare for 1-2 years minimum. Join coaching, make study plan, stay consistent."
+      ]
+    },
+    {
+      "tag": "medical_careers",
+      "patterns": [
+        "doctor career",
+        "mbbs career",
+        "medical career",
+        "nurse career",
+        "pharmacy career",
+        "healthcare jobs"
+      ],
+      "responses": [
+        "Medical Careers: MBBS (Doctor), BDS (Dentist), BAMS (Ayurveda), BHMS (Homeopathy), B.Sc. Nursing. NEET required for admission. Salary: \u20b95-30 LPA+ depending on specialization.",
+        "Healthcare sector: Doctor, Surgeon, Nurse, Pharmacist, Lab Technician, Medical Data Analyst. Growing demand, job security, good income. Specializations: Cardiology, Neurology, Orthopedics."
+      ]
+    },
+    {
+      "tag": "engineering_branches",
+      "patterns": [
+        "which engineering branch",
+        "best engineering branch",
+        "computer science career",
+        "mechanical engineering career",
+        "civil engineering career",
+        "electrical engineering"
+      ],
+      "responses": [
+        "Best Engineering Branches: Computer Science (highest demand, highest salary), Electronics (good opportunities), Mechanical (diverse roles), Civil (infrastructure growth). Choose based on interest!",
+        "Engineering branches: CS (software), Mechanical (design/manufacturing), Civil (construction), Electrical (power/electronics), Electronics (chips/semiconductors). CS has highest placements and salary."
+      ]
+    },
+    {
+      "tag": "career_quiz",
+      "patterns": [
+        "take career quiz",
+        "career assessment",
+        "which career suits me",
+        "career guidance test",
+        "aptitude test"
+      ],
+      "responses": [
+        "Career Quiz: Take our career assessment quiz in the Career Quiz tab! It asks about your education, interests, skills, work preferences, and salary expectations to recommend suitable careers.",
+        "Career Assessment: Our quiz analyzes your interests (science, commerce, arts), skills (analytical, creative, technical), and preferences to suggest career paths. Take the quiz now!"
+      ]
+    },
+    {
+      "tag": "jobs_after_10th",
+      "patterns": [
+        "job after 10th",
+        "job without 12th",
+        "employment after 10th",
+        "work after matriculation"
+      ],
+      "responses": [
+        "Jobs after 10th: ITI courses (Electrician, Mechanic, Fitter), Apprenticeship, Data Entry, BPO, Retail jobs, Delivery boy. Higher studies with job: Distance education.",
+        "After 10th, you can: Join ITI for skill training, apply for apprenticeships, do short-term courses (6 months), or continue studies through open school. Many government jobs require 10th pass."
+      ]
+    },
+    {
+      "tag": "jobs_after_12th",
+      "patterns": [
+        "job after 12th",
+        "job without degree",
+        "career after 12th without degree",
+        "internship after 12th"
+      ],
+      "responses": [
+        "Jobs after 12th: BPO/KPO, Data Entry, Sales, Retail Management, Customer Service, Digital Marketing intern, Content Writing. Salary: \u20b92-5 LPA. Grow with experience!",
+        "Career options after 12th without degree: ITI, Diploma, Apprenticeship, BPO, Computer courses, Government jobs (some require 12th pass). Many career paths allow you to study while working."
+      ]
+    },
+    {
+      "tag": "career_change",
+      "patterns": [
+        "career change",
+        "switch career",
+        "change job field",
+        "different career path",
+        "career transition"
+      ],
+      "responses": [
+        "Career Change: Identify transferable skills, take relevant courses, get certified, start with internships. Many professionals successfully transition between fields.",
+        "Switching Careers: Build skills in target field, network, start small, be patient. Common switches: Engineering to Management, IT to Data Science, Finance to Digital Marketing."
+      ]
+    },
+    {
+      "tag": "career_confusion",
+      "patterns": [
+        "confused about career",
+        "which career to choose",
+        "career advice",
+        "need guidance",
+        "unclear about future"
+      ],
+      "responses": [
+        "Career Confusion is normal! Start by: 1) Know your interests 2) Understand your skills 3) Research career options 4) Take career quiz 5) Talk to mentors. We are here to help!",
+        "Career Decision Tips: List your interests, rate your skills, research job market, consider salary and work-life balance. Take our career quiz for personalized recommendations!"
+      ]
+    },
+    {
+      "tag": "salary_expectations",
+      "patterns": [
+        "salary",
+        "how much money",
+        "earnings",
+        "package",
+        "ctc",
+        "monthly salary",
+        "starting salary"
+      ],
+      "responses": [
+        "Engineering freshers: IITs \u20b910-25 LPA, NITs \u20b95-15 LPA, Private \u20b93-8 LPA. Medical: \u20b95-15 LPA. Finance/CA: \u20b98-30 LPA. IT: \u20b94-20 LPA. Salary grows with experience!",
+        "Expected Salaries: Software Developer \u20b94-20 LPA, Data Scientist \u20b96-25 LPA, MBA (IIM) \u20b920-35 LPA, CA \u20b98-50 LPA, Civil Services \u20b98-15 LPA. Depends on college, skills, and experience."
+      ]
+    },
+    {
+      "tag": "best_careers",
+      "patterns": [
+        "best career",
+        "highest paying jobs",
+        "top careers",
+        "best jobs",
+        "future careers",
+        "career in demand",
+        "best field"
+      ],
+      "responses": [
+        "Top Careers 2024+: Software/AI, Data Science, Cyber Security, Cloud Computing, Digital Marketing, Product Management, Investment Banking, Medical (Specialists), Civil Services. These have high demand and salary!",
+        "Best Career Options: 1) AI/ML Engineer (\u20b98-40 LPA), 2) Data Scientist (\u20b96-30 LPA), 3) Product Manager (\u20b910-40 LPA), 4) Cyber Security Expert (\u20b96-30 LPA), 5) Investment Banking (\u20b910-50 LPA)."
+      ]
+    },
+    {
+      "tag": "how_to_start",
+      "patterns": [
+        "how to start career",
+        "where to begin",
+        "career steps",
+        "how to plan career",
+        "career roadmap",
+        "first step career"
+      ],
+      "responses": [
+        "Career Planning Steps: 1) Self-assessment (interests, skills), 2) Research career options, 3) Set goals, 4) Get required education/skills, 5) Gain experience through internships, 6) Build network. Start with self-assessment!",
+        "How to Start: Identify your interests first. Take our career quiz. Research fields that match your skills. Get necessary education. Build practical skills through projects. Network with professionals."
+      ]
+    },
+    {
+      "tag": "online_courses",
+      "patterns": [
+        "online courses",
+        "free courses",
+        "certification",
+        "Udemy",
+        "Coursera",
+        "edX",
+        "online learning",
+        "skill development"
+      ],
+      "responses": [
+        "Best Online Platforms: Coursera (degrees), Udemy (skills), edX (MIT/Harvard), freeCodeCamp (coding), NPTEL (engineering). Many courses are free or offer certificates!",
+        "Learn New Skills: Programming (freeCodeCamp), Data Science (Coursera), Digital Marketing (Google Digital Garage), Design (Figma). Many free resources available!"
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": [
+        "internship",
+        "internship opportunities",
+        "summer internship",
+        "paid internship",
+        "job experience"
+      ],
+      "responses": [
+        "Internships: Apply through college placement, LinkedIn, Internshala, LetsIntern. Gain real experience! Most IT companies hire interns. Internship can lead to full-time offers.",
+        "Getting Internships: Update resume, create LinkedIn profile, apply on Internshala, refer to company websites. Focus on skill-building projects. Internship experience is crucial for placements."
+      ]
+    },
+    {
+      "tag": "entrepreneurship",
+      "patterns": [
+        "startup",
+        "entrepreneur",
+        "own business",
+        "start company",
+        "founder",
+        "business"
+      ],
+      "responses": [
+        "Entrepreneurship: Identify problem, build solution, find customers. Start small with minimum viable product. Resources: Startup India, TiE, local incubators. Skills needed: Leadership, problem-solving, resilience.",
+        "Starting Your Own Business: Identify market gap, create business plan, register company, build team. Government schemes: Startup India offers tax benefits. Funding available from investors, VCs."
+      ]
+    },
+    {
+      "tag": "career_in_skindia",
+      "patterns": [
+        "career in india",
+        "india jobs",
+        "indian careers",
+        "jobs in india",
+        "future of jobs in india"
+      ],
+      "responses": [
+        "India Job Market: Growing IT, healthcare, manufacturing, services sectors. Major opportunities: IT/Software, Healthcare, E-commerce, Banking, Education, Renewable Energy. Salary is increasing!",
+        "Careers in India: IT sector leading, healthcare growing, renewable energy emerging. Remote work increasing. Skills in demand: English, Tech, Digital, Communication. Tier-2 cities showing growth."
+      ]
+    },
+    {
+      "tag": "career_for_girls",
+      "patterns": [
+        "career for girls",
+        "career for women",
+        "women careers",
+        "jobs for girls",
+        "best careers for women"
+      ],
+      "responses": [
+        "Best Careers for Women: Medicine, Engineering, Law, Management, Education, Fashion Design, Digital Marketing, Healthcare. Many scholarships available for women (AICTE Pragati).",
+        "Women in Workforce: All careers open! In India: Teaching, Medicine, Law, IT, Management are popular. Government schemes support women entrepreneurs. Skills matter, not gender!"
+      ]
+    },
+    {
+      "tag": "career_after_diploma",
+      "patterns": [
+        "after diploma",
+        "diploma career",
+        "polytechnic jobs",
+        "after iti",
+        "vocational career"
+      ],
+      "responses": [
+        "After Diploma: 1) Continue with B.Tech (lateral entry), 2) Get job in related field, 3) Pursue higher diploma. ITI Electricians, Mechanics get jobs easily. Salary: \u20b93-8 LPA.",
+        "ITI/Diploma Careers: Electrician, Mechanic, Fitter, Welder, Plumber in demand. Also: Computer operator, Data entry, Auto CAD. Short courses after diploma boost salary."
+      ]
+    },
+    {
+      "tag": "career_for_arts",
+      "patterns": [
+        "arts career options",
+        "career after arts",
+        "ba career",
+        "career in arts stream",
+        "arts students jobs"
+      ],
+      "responses": [
+        "Arts Career Options: 1) Civil Services (UPSC) - Prestigious, 2) Law (CLAT) - Growing field, 3) Journalism - Media industry, 4) Teaching - Education, 5) Psychology - Healthcare, 6) Fashion Design - Creative.",
+        "Arts Stream Jobs: Writer, Editor, Teacher, Lawyer, Civil Servant, Social Worker, Designer, Content Creator, HR. Arts students excel in communication and creativity fields."
+      ]
+    }
+  ]
+}

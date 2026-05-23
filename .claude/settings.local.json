@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(pip list *)",
+      "Bash(python *)",
+      "Bash(curl -s http://localhost:5000/)",
+      "Bash(kill %1)",
+      "Bash(curl -s http://localhost:5000/api/careers?level=10th)",
+      "Bash(curl -s http://localhost:5000/api/colleges)",
+      "Bash(curl -s http://localhost:5000/api/scholarships)",
+      "Bash(curl -s http://localhost:5000/api/exams)",
+      "Bash(curl -s http://localhost:5000/api/chat -X POST -H \"Content-Type: application/json\" -d '{\"message\":\"what after 10th\"}')",
+      "Bash(curl *)",
+      "Bash(git -C /home/darshan/Downloads/student_path_finder checkout app.py)",
+      "Bash(cp /home/darshan/Downloads/student_path_finder/app.py /tmp/app_backup.py)",
+      "Bash(git -C /home/darshan/Downloads/student_path_finder log --oneline -1)",
+      "Bash(head -318 /home/darshan/Downloads/student_path_finder/app.py)",
+      "Bash(tail -n +500 /home/darshan/Downloads/student_path_finder/app.py)",
+      "Read(//tmp/**)",
+      "Bash(python3 *)"
+    ]
+  }
+}

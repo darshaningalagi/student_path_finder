@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Login — Student Path Finder</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0A0E1A;--surface:#111827;--card:#161D2E;--gold:#F59E0B;--teal:#0EA5E9;--text:#F1F5F9;--muted:#94A3B8;--border:#1E2D45;--red:#EF4444}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem}
+.bg-glow{position:fixed;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(245,158,11,.12),transparent);pointer-events:none}
+.auth-wrap{width:100%;max-width:440px;animation:fadeUp .5s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.auth-logo{display:flex;align-items:center;gap:.6rem;margin-bottom:2rem;text-decoration:none}
+.logo-icon{width:40px;height:40px;background:linear-gradient(135deg,var(--gold),#D97706);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.logo-text{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--text)}
+.logo-text span{color:var(--gold)}
+.auth-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:2.5rem}
+.auth-card h1{font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:.4rem}
+.auth-card .subtitle{color:var(--muted);font-size:.9rem;margin-bottom:2rem}
+.form-group{margin-bottom:1.2rem}
+label{display:block;font-size:.85rem;font-weight:500;margin-bottom:.5rem;color:var(--muted)}
+input{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:12px;padding:.85rem 1rem;color:var(--text);font-size:.95rem;font-family:'DM Sans',sans-serif;transition:.2s;outline:none}
+input:focus{border-color:var(--gold);background:rgba(245,158,11,.05)}
+.btn{width:100%;padding:1rem;border-radius:12px;border:none;font-size:1rem;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:.3s}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#D97706);color:#0A0E1A;margin-top:.5rem}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(245,158,11,.35)}
+.btn-primary:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.error-msg{background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);color:#FCA5A5;padding:.8rem 1rem;border-radius:10px;font-size:.85rem;margin-bottom:1rem;display:none}
+.auth-footer{text-align:center;margin-top:1.5rem;font-size:.9rem;color:var(--muted)}
+.auth-footer a{color:var(--gold);text-decoration:none;font-weight:600}
+.divider{display:flex;align-items:center;gap:1rem;margin:1.2rem 0;color:var(--muted);font-size:.8rem}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--border)}
+.demo-box{background:rgba(14,165,233,.08);border:1px solid rgba(14,165,233,.2);border-radius:12px;padding:1rem;margin-bottom:1.5rem;font-size:.8rem;color:var(--muted)}
+.demo-box strong{color:var(--teal)}
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="auth-wrap">
+  <a href="/" class="auth-logo">
+    <div class="logo-icon">🧭</div>
+    <span class="logo-text">Student <span>Path</span> Finder</span>
+  </a>
+  <div class="auth-card">
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Sign in to continue your career exploration</p>
+    <div class="demo-box">🔑 <strong>Demo Admin:</strong> admin@spf.com / admin123</div>
+    <div class="error-msg" id="errorMsg"></div>
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" id="email" placeholder="you@example.com"/>
+    </div>
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="password" placeholder="••••••••"/>
+    </div>
+    <button class="btn btn-primary" id="loginBtn" onclick="doLogin()">Sign In →</button>
+    <div class="divider">or</div>
+    <div class="auth-footer">Don't have an account? <a href="/register">Create one free</a></div>
+  </div>
+</div>
+<script>
+async function doLogin(){
+  const btn=document.getElementById('loginBtn');
+  const err=document.getElementById('errorMsg');
+  const email=document.getElementById('email').value.trim();
+  const pw=document.getElementById('password').value;
+  if(!email||!pw){showError('Please fill in all fields');return}
+  btn.disabled=true;btn.textContent='Signing in...';
+  err.style.display='none';
+  try{
+    const r=await fetch('/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password:pw})});
+    const d=await r.json();
+    if(d.success){window.location.href='/dashboard'}
+    else{showError(d.error||'Invalid credentials');btn.disabled=false;btn.textContent='Sign In →'}
+  }catch(e){showError('Connection error. Try again.');btn.disabled=false;btn.textContent='Sign In →'}
+}
+function showError(msg){const e=document.getElementById('errorMsg');e.textContent=msg;e.style.display='block'}
+document.addEventListener('keydown',e=>{if(e.key==='Enter')doLogin()});
+</script>
+</body>
+</html>
