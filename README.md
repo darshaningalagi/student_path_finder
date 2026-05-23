@@ -1,7 +1,6 @@
 # 🧭 Student Path Finder
 
 AI-Powered Career Guidance Web Application  
-**KLE GH BCA College, Haveri** | BCA Project 2024-25
 
 ## Quick Start
 
